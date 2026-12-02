@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KA01_Скакунова_Евгения_Портфолио</title>
+<meta name="description" content="Евгения Скакунова: автоматизации на n8n для заявок, оплат и ответов клиентам. Кейсы с цифрами.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Портфолио автоматизатора</p>
+    <h1>Евгения Скакунова</h1>
+    <p class="utp">Настраиваю автоматизации на n8n: заявки сами попадают в таблицу, клиент за секунды получает ответ и ссылку на оплату, а вы каждое утро видите, кто ещё не оплатил.</p>
+    <div class="contacts">
+      <a class="btn primary" href="https://t.me/Evgenia_Skakunova">Telegram @Evgenia_Skakunova</a>
+      <a class="btn ghost" href="mailto:evskakunova777@yandex.ru">evskakunova777@yandex.ru</a>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>≈5 с</b><span>от заявки до письма со ссылкой на оплату</span></div>
+      <div class="fact"><b>≈8 с</b><span>до персонального ответа клиенту от ИИ</span></div>
+      <div class="fact"><b>5 из 5</b><span>верных ответов ИИ-помощника, без выдуманных цен</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>Кейсы</h2>
+    <p style="color:var(--muted);margin-top:-4px">Учебные проекты на моих услугах и тестовых данных. Цифры взяты из журнала выполнений n8n.</p>
+
+    <article class="card">
+      <span class="tag">Основной кейс</span><span class="tag grey">n8n · ИИ · NocoDB · Telegram · email</span>
+      <h3>Форма → ИИ → NocoDB → ссылка на оплату + Telegram: заявка оформлена за 5 секунд, неоплаченные видны каждое утро</h3>
+      <ul class="theses">
+        <li><b>До:</b> 10–15 минут ручной работы на каждую заявку, ссылку на оплату приходилось делать самой, неоплаченные заявки забывались.</li>
+        <li><b>После:</b> ИИ определяет услугу, сумма берётся из прайса, клиент получает письмо со ссылкой на предоплату, утром в Telegram приходит сводка, кому напомнить.</li>
+        <li><b>Результат:</b> 4,5–4,9 секунды от заявки до письма, 2 из 2 тестовых заявок разобраны верно, сводка нашла 2 неоплаченные заявки на 7 500 ₽.</li>
+      </ul>
+      <figure>
+        <img src="img/kartochka2_kontrol_oplat.png" alt="Утренняя сводка по оплатам в Telegram">
+        <figcaption>Утренняя сводка в Telegram. Тестовые данные, имена скрыты.</figcaption>
+      </figure>
+      <div class="more">
+        <a class="btn primary" href="case.html">Читать кейс полностью</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <span class="tag grey">n8n · ИИ · email</span>
+      <h3>Заявка на консультацию → ИИ → персональное письмо: клиент получает ответ через 8 секунд, а не на следующий день</h3>
+      <ul class="theses">
+        <li><b>До:</b> заявка висит, пока владелец не освободится и не напишет ответ вручную.</li>
+        <li><b>После:</b> ИИ пишет письмо по имени, пересказывает задачу клиента и предлагает созвон. Цены и сроки не называет, пустые письма не уходят.</li>
+        <li><b>Результат:</b> 6–9 секунд от заявки до письма во «Входящих», не в «Спаме». На вопрос о цене ИИ корректно перенёс разговор на созвон.</li>
+      </ul>
+      <figure>
+        <img src="img/c2_pismo.png" alt="Письмо клиенту, написанное ИИ">
+        <figcaption>Письмо клиенту. Тестовая заявка, имя и адрес скрыты.</figcaption>
+      </figure>
+    </article>
+
+    <article class="card">
+      <span class="tag grey">n8n · RAG · Qdrant · ИИ</span>
+      <h3>ИИ-помощник по базе знаний: отвечает на вопросы об услугах за 2–3 секунды и не выдумывает</h3>
+      <ul class="theses">
+        <li><b>До:</b> одни и те же вопросы о ценах, сроках и пакетах приходилось отвечать вручную в каждой переписке.</li>
+        <li><b>После:</b> помощник ищет ответ в FAQ из 12 разделов и отвечает только по нему. Если ответа нет, честно говорит, что уточнит.</li>
+        <li><b>Результат:</b> 5 из 5 тестовых вопросов: 3 точных ответа по документу и 2 честных отказа там, где в базе нет данных.</li>
+      </ul>
+      <figure>
+        <img src="img/c3_chat.png" alt="Ответы ИИ-помощника в чате" style="max-width:420px">
+        <figcaption>Тест в чате: цены и сроки взяты из документа.</figcaption>
+      </figure>
+    </article>
+  </section>
+
+  <section>
+    <h2>Что умею</h2>
+    <div class="skills">
+      <span>n8n: сценарии, ветвления, подсценарии</span><span>API и вебхуки</span><span>Google Таблицы, NocoDB</span>
+      <span>Telegram-боты</span><span>ИИ-разбор заявок и ответы клиентам</span><span>Базы знаний (RAG)</span>
+      <span>Платёжные ссылки</span><span>Обработка сбоев и тревоги</span><span>Описание процессов (BPMN)</span>
+    </div>
+    <p style="margin-top:18px">До автоматизации около 17 лет работала в банках, затем развивала бизнес IT-компании из Кремниевой долины в России и странах СНГ. Сначала разбираюсь, как устроен процесс, и только потом собираю решение.</p>
+  </section>
+
+  <div class="cta">
+    <h2>Нужна такая автоматизация?</h2>
+    <p>Напишите, где у вас теряются заявки или уходит время на ручной перенос. Отвечу, что можно автоматизировать и сколько это займёт.</p>
+    <div class="contacts">
+      <a class="btn primary" href="https://t.me/Evgenia_Skakunova" style="background:#fff;color:var(--ink);border-color:#fff">Написать в Telegram</a>
+      <a class="btn ghost" href="mailto:evskakunova777@yandex.ru">Написать на почту</a>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap">Евгения Скакунова · <a href="https://evskakunova-ai.ru">evskakunova-ai.ru</a></div></footer>
+</body>
+</html>
